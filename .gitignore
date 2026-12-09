@@ -1,0 +1,8 @@
+# Projekte haben eigene Git-Repos
+projects/*/
+
+# Build- und Editor-Artefakte
+bin/
+obj/
+node_modules/
+.vs/
