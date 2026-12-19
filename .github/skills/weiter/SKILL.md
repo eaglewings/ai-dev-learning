@@ -1,6 +1,7 @@
 ---
-description: Ausbildungsplan fortsetzen (Stand laden, nächsten Schritt vorschlagen)
-agent: lernbegleiter
+name: weiter
+description: "Ausbildungsplan fortsetzen (Stand laden, nächsten Schritt vorschlagen)"
+disable-model-invocation: true
 ---
 Ich möchte meinen Ausbildungsplan fortsetzen.
 

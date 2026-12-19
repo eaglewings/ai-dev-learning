@@ -1,6 +1,7 @@
 ---
-description: Sitzung beenden und Fortschritt für den nächsten Chat sichern
-agent: lernbegleiter
+name: sitzung-beenden
+description: "Sitzung beenden und Fortschritt für den nächsten Chat sichern"
+disable-model-invocation: true
 ---
 Beende diese Lernsitzung.
 

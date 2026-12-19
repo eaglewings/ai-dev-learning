@@ -1,6 +1,7 @@
 ---
-description: Wochenabschluss mit Selbsttest und Kompetenzprüfung
-agent: lernbegleiter
+name: wochenabschluss
+description: "Wochenabschluss mit Selbsttest und Kompetenzprüfung"
+disable-model-invocation: true
 ---
 Ich möchte die aktuelle Woche abschließen.
 
